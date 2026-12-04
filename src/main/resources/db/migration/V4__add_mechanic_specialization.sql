@@ -1,0 +1,2 @@
+ALTER TABLE mechanics
+    ADD COLUMN IF NOT EXISTS specialization VARCHAR(255);

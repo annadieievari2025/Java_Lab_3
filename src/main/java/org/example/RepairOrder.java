@@ -19,6 +19,10 @@ public class RepairOrder {
     @JoinColumn(name = "car_vin", nullable = false)
     private Car car;
 
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "mechanic_id")
+    private Mechanic mechanic;
+
     @OneToMany(
             mappedBy = "order",
             cascade = CascadeType.ALL,

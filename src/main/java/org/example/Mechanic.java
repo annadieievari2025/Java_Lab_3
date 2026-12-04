@@ -1,4 +1,3 @@
-
 package org.example;
 
 import jakarta.persistence.*;
@@ -16,16 +15,19 @@ public class Mechanic {
 
     private String phone;
 
+    private String specialization;
+
     protected Mechanic() {
     }
 
-    public Mechanic(String name, String phone) {
+    public Mechanic(String name, String phone, String specialization) {
         if (name == null || name.isBlank()) {
             throw new IllegalArgumentException("Mechanic name cannot be blank");
         }
 
         this.name = name;
         this.phone = phone;
+        this.specialization = specialization;
     }
 
     public Long getId() {
@@ -38,5 +40,9 @@ public class Mechanic {
 
     public String getPhone() {
         return phone;
+    }
+
+    public String getSpecialization() {
+        return specialization;
     }
 }
