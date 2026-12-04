@@ -66,7 +66,7 @@ public class RepairOrderService {
 
         RepairOrder order = findOrder(orderId);
 
-        jobs.stream().forEach(order::addJob);
+        jobs.forEach(order::addJob);
 
         repository.save(order);
     }
